@@ -1,0 +1,32 @@
+# Go artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+*.trace
+
+# Build directories
+/bin/
+/build/
+/dist/
+/pkg/
+/obj/
+
+# Vendor (uncomment if you don't commit vendor/)
+# /vendor/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
